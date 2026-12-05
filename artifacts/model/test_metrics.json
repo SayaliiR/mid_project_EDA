@@ -1,0 +1,83 @@
+{
+  "threshold": 0.51,
+  "demand_cutoff_reviews_per_month": 0.53,
+  "model": "gradient_boosting",
+  "params": {
+    "l2_regularization": 0.598145791725076,
+    "learning_rate": 0.03573884768117847,
+    "max_iter": 153,
+    "max_leaf_nodes": 120,
+    "min_samples_leaf": 23
+  },
+  "features": [
+    "LAT",
+    "LONG",
+    "CONSTRUCTION_YEAR",
+    "MINIMUM_NIGHTS",
+    "CALCULATED_HOST_LISTINGS_COUNT",
+    "AVAILABILITY_365",
+    "NEIGHBOURHOOD_GROUP",
+    "NEIGHBOURHOOD",
+    "HOST_IDENTITY_VERIFIED",
+    "INSTANT_BOOKABLE",
+    "CANCELLATION_POLICY",
+    "ROOM_TYPE",
+    "HOST_TYPE"
+  ],
+  "training_rows": 54038,
+  "test_rows": 13510,
+  "versions": {
+    "python": "3.10.18",
+    "scikit-learn": "1.7.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3",
+    "joblib": "1.6.0"
+  },
+  "results": {
+    "final_model_test": {
+      "accuracy": 0.7108808290155441,
+      "precision": 0.7116664202277097,
+      "recall": 0.7110356034864825,
+      "specificity": 0.7107254116599911,
+      "f1": 0.7113508720070943,
+      "balanced_accuracy": 0.7108805075732368,
+      "roc_auc": 0.7847641616189268,
+      "average_precision": 0.781503804261864,
+      "log_loss": 0.5583364997222066,
+      "tn": 4791,
+      "fp": 1950,
+      "fn": 1956,
+      "tp": 4813
+    },
+    "final_model_train_plus_validation": {
+      "accuracy": 0.7517487693845072,
+      "precision": 0.7542325372799641,
+      "recall": 0.7468911917098445,
+      "specificity": 0.7566067066400177,
+      "f1": 0.7505439128251855,
+      "balanced_accuracy": 0.7517489491749312,
+      "roc_auc": 0.8380576702737145,
+      "average_precision": 0.8393385775873615,
+      "log_loss": 0.5048593808430206,
+      "tn": 20442,
+      "fp": 6576,
+      "fn": 6839,
+      "tp": 20181
+    },
+    "dummy_test": {
+      "accuracy": 0.4989637305699482,
+      "precision": 0.0,
+      "recall": 0.0,
+      "specificity": 1.0,
+      "f1": 0.0,
+      "balanced_accuracy": 0.5,
+      "roc_auc": 0.5,
+      "average_precision": 0.5010362694300519,
+      "log_loss": 0.6931471045381321,
+      "tn": 6741,
+      "fp": 0,
+      "fn": 6769,
+      "tp": 0
+    }
+  }
+}

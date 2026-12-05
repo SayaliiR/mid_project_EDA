@@ -1,0 +1,14 @@
+part,setting,option,high_demand_pct,listings,comparisons,median_points,p90_points,label_changes_pct,train_loss,train_accuracy,train_auc,val_loss,val_accuracy,val_auc
+1 actual share,Instant booking,No,50.03686975758135,21698.0,,,,,,,,,,
+1 actual share,Instant booking,Yes,50.0,21532.0,,,,,,,,,,
+1 actual share,Cancellation policy,Flexible,50.356081034363555,14463.0,,,,,,,,,,
+1 actual share,Cancellation policy,Moderate,49.82108450316543,14532.0,,,,,,,,,,
+1 actual share,Cancellation policy,Strict,49.87706357569371,14235.0,,,,,,,,,,
+1 actual share,Host ID verification,Unconfirmed,50.02536315425409,21685.0,,,,,,,,,,
+1 actual share,Host ID verification,Verified,50.011603620329545,21545.0,,,,,,,,,,
+2 score change,Instant booking,,,,10808.0,0.22636981171891418,1.6152555361335181,1.3230940044411548,,,,,,
+2 score change,Cancellation policy,,,,21616.0,0.640133693488909,2.8727284062125102,1.8551073279052552,,,,,,
+2 score change,Host ID verification,,,,10808.0,0.3438454262924828,1.6817329496776272,0.9715025906735751,,,,,,
+2 score change,Minimum nights: 3 vs 30,,,,10808.0,24.35502109356509,47.20966761179431,61.96336047372317,,,,,,
+3 remove all three,All 13 features,,,,,,,,0.494624576124415,0.7616932685634976,0.8481954813285036,0.5621215120975958,0.7117875647668394,0.7807537963262683
+3 remove all three,Without the 3 settings,,,,,,,,0.4958658532907349,0.7607679851954661,0.8465954247318894,0.5624081352030197,0.7101221317542561,0.780072157927255

@@ -1,0 +1,12 @@
+# Borough shapes: download them yourself (see streamlit_app/README.md)
+data/nyc_borough_boundaries.geojson
+
+# Old or personal files kept on this computer only
+local_only/
+
+# Machine-specific and generated files
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
