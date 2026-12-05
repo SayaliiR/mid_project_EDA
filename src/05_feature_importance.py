@@ -61,8 +61,8 @@ for i, (v, s) in enumerate(zip(d.accuracy_drop * 100, d.std_over_shuffles * 100)
 ax.set_yticks(y, [LABELS[f] for f in d.feature])
 ax.axvline(0, color="black", lw=1)
 ax.set_xlabel("Drop in validation accuracy after shuffling (percentage points)")
-ax.set_title("Which features does the model rely on?\n"
-             f"Permutation importance, gradient boosting. Baseline validation accuracy = {baseline:.1%}")
+fig.suptitle("Feature importance", fontsize=18, fontweight="bold")
+ax.set_title(f"Permutation importance, gradient boosting. Baseline validation accuracy = {baseline:.1%}")
 ax.margins(x=0.1)
 ax.spines[["top", "right"]].set_visible(False)
 fig.text(0.01, 0.01, f"Mean of {REPEATS} shuffles; error bars = 1 standard deviation across shuffles. "
